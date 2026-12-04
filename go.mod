@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/chzyer/readline v1.5.1
 	github.com/kardianos/service v1.3.0
-	github.com/lytecache/lytecache-go v0.3.0
+	github.com/lytecache/lytecache-go v0.4.0
 	github.com/prometheus/client_golang v1.24.1
 	github.com/prometheus/common v0.70.1
 	github.com/spf13/cobra v1.10.2
